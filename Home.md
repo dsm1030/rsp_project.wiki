@@ -4,7 +4,6 @@ rsp_project is a ROS implementation that enables Turtlebot3 to detect and follow
 
 Here is a detailed documentation of the implementation
 
-## Customized ROS message
 
 ## Package List
 
