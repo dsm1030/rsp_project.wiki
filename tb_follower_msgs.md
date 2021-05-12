@@ -1,6 +1,5 @@
 # tb_follower_msgs
-
-# Customized Messages
+This is a package of a few customized ros messages
 
 ### 1. ar_tag.msg
 
