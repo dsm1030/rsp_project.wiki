@@ -1,6 +1,8 @@
 # tb_follower_srvcli
 tb_follower_srvcli is an actionlib server & client implementation.
 
+***
+
 # Nodes
 ## 1. server_node
 
@@ -18,10 +20,21 @@ filtered laserscan information
 - cmd_vel (geometry_msgs/Twist) \
 command velocity for turtlebot
 
-### 1.3 Parameters
+## 2. client_node 
 
-- status (boolean, default: 0) \
+This node provide a gui to interact with the actionlib server node, providing control over some parameters. The gui provide a on/off switch that start/cancel the follow behavior; and a slider that can adjust the following distance.
+
+
+
+***
+
+
+# Parameters
+
+- status (boolean, default: false) \
 this parameter will start/stop the actionlib goal: follow. Control of this parameter is enabled in the client gui.
 
 - follow_range (double, default: 0.5) \
 this parameter adjust the following distance between the follower and followee. Control of this parameter is enabled in the client gui.
+
+
