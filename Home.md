@@ -20,9 +20,9 @@ Here is a detailed documentation of the implementation
   all the custom messages
 6. tb_follower_actions
   follow action 
-7. tb_follower_srvcli: 
-  - server_node: actionlib server: follow object from both artag&laserscan info, maps target position to own velocity cmd.
-  - client_node: actionlib client & rqt server: send/cancel goal from rqt, adjust following distance
+7. tb_follower_srvcli
+   - server_node: actionlib server: follow object from both artag&laserscan info, maps target position to own velocity cmd.
+   - client_node: actionlib client & rqt server: send/cancel goal from rqt, adjust following distance
 8. tb_follower_launch: a launch pkg
 
 
