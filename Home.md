@@ -4,6 +4,10 @@ rsp_project is a ROS implementation that enables Turtlebot3 to detect and follow
 
 Here is a detailed documentation of the implementation
 
+## Tutorial
+
+Tutorial can be found in README.md or [here](https://github.com/dsm1030/rsp_project/wiki/tutorial)
+
 ## Package List
 
 1. laserscan_filter \
