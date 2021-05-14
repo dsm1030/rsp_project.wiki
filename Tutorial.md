@@ -1,3 +1,4 @@
+## Using Real Robot
 1. Install
     - First you need to install ros and all listed dependent ros packages.
     - put `rsp_project` under your workspace's `src` folder
@@ -50,3 +51,25 @@
 5. Using gui
     - status: this control starts/ends the following task, choose "1" to start follow, and "0" to stop
     - distance: it can adjust the following distance between the turtlebot follower and the target.
+
+
+***
+
+## Using Gazebo
+
+1. Source the built packages
+```
+source {path_to_your_workspace}/devel/setup.bash
+```
+2. Start Gazebo instead of real robot
+```
+roslaunch turtlebot_gazebo turtlebot_gazebo.launch
+```
+3. In a different terminal, start the follower packages
+```
+roslaunch tb_follower_launch tb_follower_launch.launch
+```
+4. To control the followee, run the teleop node, in a seperate terminal
+```
+rosrun turtlebot3_teleop turtlebot3_teleop_key cmd_vel:=/followee/cmd_vel
+```
